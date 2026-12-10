@@ -1,25 +1,13 @@
 # Agent-google
 
-ADK-based support agent.
+Learning project: A2A, remote agents and GCP agent deployment with ADK.
+A coordinator calls private remote agents (logs, metrics, remediation) on Cloud Run, each with its own service account.
+
+See PLAN.md for the plan and DECISIONS.md for the decision log.
 
 ## Setup
 ```powershell
 python -m venv .venv
 .\.venv\Scripts\Activate.ps1
 pip install -r requirements.txt
-Copy-Item .env.example .env
 ```
-
-## Run locally
-```powershell
-adk web agents
-```
-
-## Test
-```powershell
-pytest tests
-```
-
-## Deploy
-- Cloud Run: `.\deploy\deploy_cloud_run.ps1 -Project <id> -ServiceAccount <sa>`
-- Agent Engine: `python deploy\deploy_agent_engine.py`

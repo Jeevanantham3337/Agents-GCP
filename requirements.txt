@@ -1,4 +1,5 @@
 google-adk
+python-dotenv
 google-cloud-aiplatform[agent_engines]
 uvicorn
 pytest
