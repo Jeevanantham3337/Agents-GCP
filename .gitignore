@@ -40,3 +40,6 @@ Thumbs.db
 # Logs and temp files
 *.log
 *.tmp
+
+# Private notes with project-specific details
+*.private.md
