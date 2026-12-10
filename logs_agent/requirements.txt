@@ -1,0 +1,4 @@
+google-adk[a2a]
+google-cloud-logging
+python-dotenv
+uvicorn

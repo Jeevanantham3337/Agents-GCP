@@ -1,4 +1,7 @@
-google-adk
+google-adk[a2a]
+google-cloud-logging
+google-auth
+httpx
 python-dotenv
 google-cloud-aiplatform[agent_engines]
 uvicorn

@@ -1,11 +1,42 @@
+# Virtual environments
+venv/
 .venv/
+env/
+
+# Secrets and local config (never commit)
 .env
+.env.*
+!.env.example
+*.pem
+*.key
+service-account*.json
+*-credentials.json
+application_default_credentials.json
+
+# Python
 __pycache__/
-*.pyc
+*.py[cod]
+*.egg-info/
+build/
+dist/
 .pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
 
 # ADK local session/state storage
 .adk/
 *.db
 *.sqlite
 *.sqlite3
+
+# Editor / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Logs and temp files
+*.log
+*.tmp

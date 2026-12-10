@@ -1,0 +1,5 @@
+google-adk[a2a]
+google-auth
+httpx
+python-dotenv
+uvicorn

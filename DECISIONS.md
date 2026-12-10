@@ -26,6 +26,9 @@ Newest entries go at the bottom of each section.
 | 17 | 2026-12-09 | Git ignore | Added `.adk/`, `*.db`, `*.sqlite`, `*.sqlite3` to `.gitignore`. | `adk web` stores local sessions in `agents/support_agent/.adk/session.db`. It holds conversation data and must not be committed. |
 | 18 | 2026-12-10 | Project direction | Pivot to a learning project for A2A and remote agents: coordinator plus private logs, metrics and remediation agents, one service account and one Cloud Run service each. See `PLAN.md`. | Goal is to learn A2A, remote agents and GCP deployment, with IAM boundaries that simulate separate teams. |
 | 19 | 2026-12-10 | Cleanup | Removed `agents/`, `app/`, `factory/`, `deploy/`, `tests/` and the root `Dockerfile`. Superseded decisions 3, 4 and 5. | The single-runtime support agent layout does not fit the new design. Each agent gets its own folder and Dockerfile. |
+| 20 | 2026-12-10 | Naming | The coordinator is `incident_triage_agent`, and its service account is `sa-triage` (was `sa-coordinator`). | Clearer naming. Use `SA triage` in gcloud commands. |
+| 21 | 2026-12-10 | Remote auth | Only the triage agent has auth code (`auth.py`, an httpx hook that attaches Cloud Run ID tokens). Specialists are private servers protected by IAM `run.invoker`. | Only the caller needs to present a token. |
+| 22 | 2026-12-10 | Triage agent role | `incident_triage_agent` stays an A2A **client** (no `to_a2a`, no `PUBLIC_HOST`). It is deployed privately on Cloud Run as `sa-triage`. | Explicit user decision. Specialists are the only A2A servers. |
 
 ## Resolved issues
 
